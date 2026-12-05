@@ -1,6 +1,6 @@
-## Hi, I'm Esteban
+# Hi, I'm Esteban
 
-Computer Science student based in France, exploring software development, algorithms, and AI through personal projects and hands-on learning.
+Computer Science student in France, interested in software development, algorithms, and AI. I build personal and collaborative projects to put these interests into practice.
 
 ## Projects
 
@@ -8,26 +8,18 @@ Computer Science student based in France, exploring software development, algori
 
 Desktop application designed to simplify food tracking for people with diabetes.
 
+**Technology:** Python  
 **Recognition:** Prix de l'Originalité — Trophée NSI 2026, Académie de Grenoble.
- 
-### [Nuit de l'info 2026](https://github.com/Bouncii/NDI_2026)
 
+### [Nuit de l'Info 2026](https://github.com/Bouncii/NDI_2026)
 
-## Contact 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077b5?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0nMjU2JyBoZWlnaHQ9JzI1NicgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSd4TWlkWU1pZCcgdmlld0JveD0nMCAwIDI1NiAyNTYnPjxwYXRoIGQ9J00yMTguMTIzIDIxOC4xMjdoLTM3LjkzMXYtNTkuNDAzYzAtMTQuMTY1LS4yNTMtMzIuNC0xOS43MjgtMzIuNC0xOS43NTYgMC0yMi43NzkgMTUuNDM0LTIyLjc3OSAzMS4zNjl2NjAuNDNoLTM3LjkzVjk1Ljk2N2gzNi40MTN2MTYuNjk0aC41MWEzOS45MDcgMzkuOTA3IDAgMCAxIDM1LjkyOC0xOS43MzNjMzguNDQ1IDAgNDUuNTMzIDI1LjI4OCA0NS41MzMgNTguMTg2bC0uMDE2IDY3LjAxM1pNNTYuOTU1IDc5LjI3Yy0xMi4xNTcuMDAyLTIyLjAxNC05Ljg1Mi0yMi4wMTYtMjIuMDA5LS4wMDItMTIuMTU3IDkuODUxLTIyLjAxNCAyMi4wMDgtMjIuMDE2IDEyLjE1Ny0uMDAzIDIyLjAxNCA5Ljg1MSAyMi4wMTYgMjIuMDA4QTIyLjAxMyAyMi4wMTMgMCAwIDEgNTYuOTU1IDc5LjI3bTE4Ljk2NiAxMzguODU4SDM3Ljk1Vjk1Ljk2N2gzNy45N3YxMjIuMTZaTTIzNy4wMzMuMDE4SDE4Ljg5QzguNTgtLjA5OC4xMjUgOC4xNjEtLjAwMSAxOC40NzF2MjE5LjA1M2MuMTIyIDEwLjMxNSA4LjU3NiAxOC41ODIgMTguODkgMTguNDc0aDIxOC4xNDRjMTAuMzM2LjEyOCAxOC44MjMtOC4xMzkgMTguOTY2LTE4LjQ3NFYxOC40NTRjLS4xNDctMTAuMzMtOC42MzUtMTguNTg4LTE4Ljk2Ni0xOC40NTMnIGZpbGw9JyNmZmYnLz48L3N2Zz4K)](https://www.linkedin.com/in/esteban-dubois/)
+Collaborative web application developed for [Nuit de l'Info 2026](https://www.nuitdelinfo.com/), built around the fictional "Musée des Réussites 2046".
 
+The application features interactive museum rooms, puzzles, mini-games, a player progression system, a casino, a card shop, and an AI-themed CAPTCHA.
 
-<!--
-**EstebanDubois12/EstebanDubois12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**My contribution:** Developed the casino section and the card shop, including the card collection system.
 
-Here are some ideas to get you started:
+## Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esteban-dubois/)
+[![Signal](https://img.shields.io/badge/Signal-3A76F0?style=flat&logo=signal&logoColor=white)](https://signal.me/#eu/_NSP0A3cXDrq8UMTj-Mn8ajyEraz2qx90ZFgZw-6fkZIJsnmKrhHcKK1M1NdZwVF)
